@@ -1,0 +1,16 @@
+.conteiner{
+display: flex;
+flex-direction: column;
+height: 100%;
+margin-top: 1em;
+color:#fff;
+}
+        
+.recadozoa{
+    display: flex;
+  
+
+}
+.paposerio{
+
+}

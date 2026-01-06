@@ -1,0 +1,54 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #245c57;
+   
+    section{
+        width: 33%;
+        height: 100%;
+        margin-bottom: 1em;
+     } 
+
+     .genero{
+        display: flex;
+        align-items: center;
+        margin-top: 2em;
+        padding-left: 1em;
+    
+       select{
+        margin-right: 5em;
+       }
+        label{
+            padding-right: .5em;
+        }
+      
+     }
+    }
+      p {
+            padding-left:1em;
+            span{
+                padding-left: .5em;
+            }
+        }
+
+
+ @media (max-width: 1024px){
+    .container{
+        width: 80%;     
+    }
+}
+@media (max-width: 768px){
+    .container{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 78%;
+    
+    section{
+        width: 100%;
+        height: 33%;
+     } 
+
+    }
+}  
